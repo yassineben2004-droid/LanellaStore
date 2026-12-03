@@ -328,3 +328,7 @@ footer a{color:#fff;font-weight:700}
 footer .logo svg{color:#fff}
 footer{padding-bottom:40px}
 @media(max-width:899px){footer{padding-bottom:110px}}
+
+/* logo Lanella (illustrazione + scritta) */
+.logo-img img{height:52px;width:auto;display:block}
+@media(min-width:800px){.logo-img img{height:60px}}

@@ -72,7 +72,7 @@ function chiaro(hex) {   // very light version of the accent color, for badges
 const TOPBAR = `<div class="topbar">Spedizione gratuita in tutta Italia · 2 pecorelle -${S2}%</div>`;
 
 const SOLE = `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="16" r="8.5"/><path d="M12 12.5c3 2 9 2 12.5 0M11 17c3.5 2 10 2 14 0"/><ellipse cx="8.5" cy="14" rx="4" ry="4.6" fill="currentColor" stroke="none"/><path d="M14 25v3M22 25v3"/></svg>`;
-const HEADER = `<header><div class="wrap testa-in"><a class="logo" href="index.html" aria-label="Lanella, torna alla home">${SOLE}<span>Lanella</span></a><nav><a href="index.html">La pecorella</a><a href="contact.html">Contatti</a></nav></div></header>`;
+const HEADER = `<header><div class="wrap testa-in"><a class="logo logo-img" href="index.html" aria-label="Lanella, torna alla home"><img src="img/logo-orizzontale.png" alt="Lanella" width="186" height="58"></a><nav><a href="index.html">La pecorella</a><a href="contact.html">Contatti</a></nav></div></header>`;
 const onda = (dir, col) => dir === 'su'
   ? `<svg class="onda su" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C260 4 520 4 760 26s520 30 680 4V60H0z" fill="${col}" opacity=".35"/><path d="M0 40C300 14 560 18 800 36s460 22 640 2V60H0z" fill="${col}"/></svg>`
   : `<svg class="onda giu" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v26c-180 26-420 30-680 8S260 6 0 30z" fill="${col}"/></svg>`;
@@ -80,7 +80,7 @@ const onda = (dir, col) => dir === 'su'
 const FOOTER = `<div class="pie-onda">${onda('su', '#b0655f')}</div>
 <footer>
   <div class="wrap">
-    <div class="logo" style="justify-content:center;color:#fff;margin-bottom:14px">${SOLE}<span>Lanella</span></div>
+    <div class="logo" style="justify-content:center;color:#fff;margin-bottom:14px"><span>Lanella</span></div>
     <a href="index.html">La pecorella</a>
     <a href="terms.html">Termini di vendita</a>
     <a href="privacy.html">Privacy e cookie</a>

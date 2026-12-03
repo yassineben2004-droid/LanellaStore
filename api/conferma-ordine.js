@@ -26,8 +26,8 @@ function mailCliente({ numero, nome, prodotto, variante, qta, totale, indirizzo,
   const html = `
 <div style="background:#eef3f9;padding:24px 12px;font-family:Helvetica,Arial,sans-serif">
   <div style="max-width:520px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden">
-    <div style="background:#b0655f;padding:22px;text-align:center">
-      <img src="${SITO}/img/logo.png" alt="Lanella" height="32" style="height:32px;width:auto">
+    <div style="background:#ffffff;padding:18px;text-align:center;border-bottom:1px solid #f0e4dc">
+      <img src="${SITO}/img/logo.png" alt="Lanella" height="48" style="height:48px;width:auto">
     </div>
     <div style="padding:28px 24px">
       <h1 style="margin:0 0 10px;font-size:22px;color:#0b1b33">Grazie${nome ? ' ' + esc(nome) : ''}! Il tuo ordine è confermato 🎉</h1>
