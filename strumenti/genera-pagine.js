@@ -52,7 +52,7 @@ const T = {
 /* stesse domande su tutte le pagine */
 const FAQ_COMUNI = [
   ['Come funzionano gli sconti bundle?', `Più pezzi metti nel carrello, più risparmi su tutto: 2 pezzi -${S2}%, 3 o più -${S3}%. Si applica da solo, senza codici.`],
-  ['Quanto ci mette la spedizione?', "Gli ordini vengono preparati in 1-2 giorni lavorativi, poi la consegna richiede 7-12 giorni lavorativi. La spedizione è gratuita in tutta Italia e ricevi il numero di tracciamento via email appena il pacco parte."],
+  ['Quanto ci vorrà per il mio pacco?', "La consegna richiede indicativamente 7-12 giorni lavorativi, più 1-2 giorni di preparazione dell'ordine. Ricevi il codice di tracciamento via email appena il pacco parte."],
   ['Resi e rimborsi', 'Puoi restituire il tuo ordine entro 14 giorni dalla consegna (diritto di recesso). Le spese di restituzione sono a carico del cliente e il rimborso arriva dopo che abbiamo ricevuto e controllato il prodotto. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.']
 ];
 
@@ -173,15 +173,13 @@ ${p.opzioni.length ? `
       <div class="etichetta">SCEGLI LE OPZIONI</div>` : ''}
       <div id="pezzi"></div>
 
-      <div class="natale" id="natale" hidden>🎄 <span>Ordina entro <b id="natale-data"></b> per riceverlo prima di Natale</span></div>
-
       <button class="cta" id="compra" type="button">Aggiungi al carrello</button>
 
       <div class="pagamenti"><span>VISA</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>G Pay</span></div>
 
       <div class="info-acc">
         <details><summary>✨ Com'è fatto</summary><p>${t.sub}</p></details>
-        <details><summary>🚚 Spedizione gratuita e tracciata</summary><p>Prepariamo l'ordine in 1-2 giorni lavorativi, poi la consegna richiede 7-12 giorni lavorativi. Ricevi il numero di tracciamento via email appena il pacco parte.</p></details>
+        <details><summary>🚚 Spedizione gratuita e tracciata</summary><p>La spedizione è gratuita e ricevi il numero di tracciamento via email appena il pacco parte.</p></details>
         <details><summary>↩️ Reso entro 14 giorni</summary><p>Puoi restituire il prodotto entro 14 giorni dalla consegna. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.</p></details>
       </div>
     </div>
