@@ -25,10 +25,10 @@ const S2 = C.sconti[2], S3 = C.sconti[3];
 const T = {
 
   pecora: {
-    titolo: 'Pecorella Porta-Gomitolo in Legno — Lanella',
-    meta: 'La pecorella in legno che tiene fermo il gomitolo mentre lavori a uncinetto o a maglia: il filo esce dalla bocca, il gomitolo non scappa più. Il regalo di Natale per chi ama l\'uncinetto. Spedizione gratuita in Italia.',
+    titolo: 'Pecorella Porta-Gomitolo — Lanella',
+    meta: 'La pecorella che tiene fermo il gomitolo mentre lavori a uncinetto o a maglia: il filo esce dalla bocca, il gomitolo non scappa più. Il regalo di Natale per chi ama l\'uncinetto. Spedizione gratuita in Italia.',
     badge: 'IL REGALO PERFETTO PER CHI FA L\'UNCINETTO 🧶',
-    sub: "Metti il gomitolo dentro la pecorella, fai uscire il filo dalla bocca e lavora tranquilla: il gomitolo resta fermo al suo posto, gira dentro le doghe di legno e non rotola più sotto il divano. Sulla schiena ci sono i fori per tenere uncinetti, ferri e forbici sempre a portata di mano.",
+    sub: "Metti il gomitolo dentro la pecorella, fai uscire il filo dalla bocca e lavora tranquilla: il gomitolo resta fermo al suo posto, gira dentro la pecorella e non rotola più sotto il divano. Sulla schiena ci sono i fori per tenere uncinetti, ferri e forbici sempre a portata di mano.",
     chips: ['🐑 Il gomitolo non scappa più', '🧶 Il filo scorre dalla bocca', '✂️ Fori per uncinetti e forbici', '🎁 Bellissima anche come decorazione'],
     blocchi: [
       ['img/pecora-8.jpg', '', 'Basta inseguire il gomitolo',
@@ -38,10 +38,10 @@ const T = {
       ['img/pecora-9.jpg', '', 'Il regalo che fa commuovere',
        "Per la mamma, la nonna, l'amica che fa le coperte a uncinetto: è il regalo che si ricordano, perché lo usano davvero ogni sera."],
       ['img/pecora-2.jpg', '', 'Bella anche quando non lavori',
-       "Il legno chiaro e le forme morbide la rendono una piccola decorazione per il soggiorno. Con un gomitolo colorato dentro è ancora più carina."]
+       "Le forme morbide e il colore naturale la rendono una piccola decorazione per il soggiorno. Con un gomitolo colorato dentro è ancora più carina."]
     ],
     faq: [
-      ['Cosa c\'è nella confezione?', 'La pecorella porta-gomitolo in legno. Gomitolo, uncinetti e forbici che vedi nelle foto non sono inclusi.'],
+      ['Cosa c\'è nella confezione?', 'La pecorella porta-gomitolo. Gomitolo, uncinetti e forbici che vedi nelle foto non sono inclusi.'],
       ['Va bene per tutti i gomitoli?', 'È pensata per i gomitoli classici da uncinetto e maglia. I gomitoli molto grandi o le lane giganti potrebbero non entrare: se hai dubbi scrivici prima di ordinare.'],
       ['Come si inserisce il gomitolo?', 'Apri la pecorella, appoggia il gomitolo all\'interno, fai passare il filo dall\'anello sulla bocca e richiudi. Fatto: tiri il filo e il gomitolo gira dentro senza scappare.'],
       ['È adatta come regalo?', 'Sì: arriva nella sua scatola. Al checkout puoi inserire direttamente l\'indirizzo di chi la riceve.']

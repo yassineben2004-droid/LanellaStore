@@ -22,7 +22,7 @@ const CATALOGO = {
   prodotti: {
 
     pecora: {
-      nome: 'Pecorella Porta-Gomitolo in Legno',
+      nome: 'Pecorella Porta-Gomitolo',
       breve: 'Pecorella porta-gomitolo',
       pagina: 'pecorella-porta-gomitolo.html',
       prezzo: 3990,
